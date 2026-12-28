@@ -1,6 +1,6 @@
 Name: cookbook-snort
 Version: %{__version}
-Release: %{__release}%{?dist}.1
+Release: %{__release}%{?dist}
 BuildArch: noarch
 Summary: cookbook to deploy snort in redborder environments
 

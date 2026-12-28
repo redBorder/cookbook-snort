@@ -1,6 +1,13 @@
 cookbook-snort CHANGELOG
 ===============
 
+## 2.0.2
+
+  - Miguel Negrón
+    - [6e39c67] Merge pull request #19 from redBorder/bugfix/rpm_release
+  - manegron
+    - [6e39c67] Use the same RPM release as the other cookbooks
+
 ## 2.0.1
 
   - Miguel Negrón
