@@ -1,6 +1,13 @@
 cookbook-snort CHANGELOG
 ===============
 
+## 2.0.5
+
+  - Miguel Negrón
+    - [a4fba5f] Merge pull request #25 from redBorder/improvement/#28026_cookbook_sbom_deps
+  - manegron
+    - [5f44243] Add the cookbook dependencies and the installed packages to the SBOM
+
 ## 2.0.4
 
   - Miguel Negrón
